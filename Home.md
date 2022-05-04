@@ -1,6 +1,5 @@
 ## Project
-
-로고
+![pickshare](https://user-images.githubusercontent.com/87610758/166643836-bf3c7397-f99c-46bd-bd02-1af8a6f234e1.png)
 
 
 ## About
