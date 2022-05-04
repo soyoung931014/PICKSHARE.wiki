@@ -1,3 +1,6 @@
+### 헤더 네비게이션
+![사이드바(비로그인시)](https://user-images.githubusercontent.com/87610758/166643108-8f34ce71-2823-4cb6-b56a-13dee89f65f1.png)
+
 ### 푸터
 ![푸터 (2)](https://user-images.githubusercontent.com/87610758/166640043-49224cc5-cfc0-4285-a2a0-ddc63104214f.png)
 
