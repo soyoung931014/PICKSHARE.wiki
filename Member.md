@@ -3,7 +3,6 @@
 | Role | Name | Position | Github ID | E-mail |
 | :----------- | :------------: | :------------: | :------------: | :------------: |
 | 팀장 | 박소영 | Fullstack | [soyoung931014](https://github.com/soyoung931014) | soyoung931014@gmail.com |
-| 팀원 | 김제완 | Fullstack | [Jaekomplett](https://github.com/Jaekomplett) | wanzekim@gmail.com |
 | 팀원 | 양보영 | Fullstack | [boyoung589](https://github.com/boyoung589) | boyoung589@gmail.com |
 
 <details>
@@ -24,34 +23,6 @@
 <!-- <img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/> 
 -->
 
-<p>
-
-<p>
-</div>
-</details>
-<p>
-
-<details>
-<summary>김제완</summary>
-<div markdown="1">       
-- Position : Fullstack
-<p>
-<p>
-- Stack : 
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-<img alt="React Router" src ="https://img.shields.io/badge/React Router-CA4245.svg?&style=for-the-badge&logo=React Router&logoColor=fff"/>
-<img alt="React Recoil" src ="https://img.shields.io/badge/React Recoil-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
-![Axios](https://img.shields.io/badge/Axios-6236FF?style=for-the-badge&logo=axios&logoColor=white)
-<img src="https://img.shields.io/badge/sass-FA8072?style=for-the-badge&logo=sass&logoColor=white">
-<img alt="GSAP" src ="https://img.shields.io/badge/GSAP-68BC71.svg?&style=for-the-badge&logo=GSAP&logoColor=fff"/>
-
-<!-- <img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/> 
--->
-<p>
 
 <p>
 </div>
